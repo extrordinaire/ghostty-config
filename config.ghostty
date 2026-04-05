@@ -1,0 +1,38 @@
+# --- Dimensiones exactas ---
+window-width = 80
+window-height = 60
+
+# --- Ajuste a caracteres (Snap to grid) ---
+# Obliga a macOS a redimensionar la ventana en bloques del tamaño de tu fuente
+window-step-resize = true
+
+# --- Cero Padding ---
+window-padding-x = 0
+window-padding-y = 0
+
+# --- Efecto Liquid Glass (macOS Tahoe) ---
+# En lugar de un número, le pasamos el material nativo de Apple.
+# Esto activa la refracción y deformación óptica en los bordes.
+background-blur = macos-glass-regular
+
+# Para el Liquid Glass, la opacidad funciona como un "tinte". 
+# Ponla en 1 (o algo muy alto como 0.95) porque el motor de Tahoe 
+# ya se encarga de calcular la transparencia y la luz por su cuenta.
+background-opacity = 0.1
+
+# --- Configuración de Fuente ---
+# Reemplaza 'Nombre-Exacto' por el que viste en el Catálogo Tipográfico
+font-family = "FiraCode-Nerd-Font"
+
+# Te recomiendo un tamaño cómodo para apreciar el logo
+font-size = 14
+
+font-feature = +calt
+font-feature = +liga
+font-feature = +dlig
+font-feature = +ss01
+font-feature = +ss02
+font-feature = +ss03
+
+# Opcional: Si quieres que las flechas se vean aún más claras
+font-feature = dlig
