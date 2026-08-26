@@ -1,6 +1,6 @@
 # --- Dimensiones exactas ---
 window-width = 80
-window-height = 60
+window-height = 24
 
 # --- Ajuste a caracteres (Snap to grid) ---
 # Obliga a macOS a redimensionar la ventana en bloques del tamaño de tu fuente
@@ -36,3 +36,5 @@ font-feature = +ss03
 
 # Opcional: Si quieres que las flechas se vean aún más claras
 font-feature = dlig
+
+macos-titlebar-style = hidden
